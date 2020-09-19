@@ -5,7 +5,6 @@
 ## Setup
 - `.RCON_message` - Sends a message to the server to test RCON
 - `.RCON_unban` - Unbans everyone from the server
-- `.link` - Connect your SteamID to the bot
+- `.link` - Connect your discord profile to your SteamID to the bot
 - `.setup_server` - Connects the bot to the CSGO server
-- `.setup_team1` - Sets the channel for Team 1
-- `.setup_team2` - Sets the channel for Team 2
+- `.about` - Displays bot information and version
