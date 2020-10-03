@@ -121,6 +121,7 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
         ```json
         {
             "discord_token": "123fkdjsh123alksjfhlaskdjafhlkj1hl3kj4hlkjss",
+            "bot_IP": "",
             "servers": [
                 {
                     "server_address": "csgo.yannickgloster.com",
