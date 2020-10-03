@@ -1,24 +1,19 @@
-Welcome to the discord-10man wiki!
+# Discord 10man Bot
 
-# discord-10man
-Discord bot for CS:GO Scrims and Pugs
+![GitHub Pipenv locked Python version](https://img.shields.io/github/pipenv/locked/python-version/yannickgloster/discord-10man?style=for-the-badge) ![GitHub](https://img.shields.io/github/license/yannickgloster/discord-10man?style=for-the-badge)
 
-#### config.json example:
-```json
-{
-    "discord_api": "Discord API Bot Secret Key",
-    "server_address": "Server Address/IP",
-    "server_port": 27015,
-    "server_password": "Server Password",
-    "RCON_password": "RCON Password"
-}
-```
+Do you have a csgo server and want to organize PUGs with your friends in discord? This bot allows for a command driven or queue driven pick up game system. Essentially your own personal popflash, built right into your discord server.
 
-Perms Integer: 17300560
-
-Using:
-- [get5 (CSGO Server Plugin)](https://github.com/splewis/get5)
-- [discord.py 1.4.1](https://pypi.org/project/discord.py/)
-- [discord.py[voice] 1.4.1](https://pypi.org/project/discord.py/)
-- [python.valve 0.2.1](https://pypi.org/project/python-valve/)
-- [steam 1.0.2](https://steam.readthedocs.io/en/stable/intro.html#)
+## Features
+- Command Based PUG
+- Queue Based PUG w/ Ready Up
+- Multiple Servers
+- Random Captains
+- Player Veto
+- Map Veto
+- Auto Voice Channel Creation for Teams
+- Channel Deletion After Game
+- Score Updates in Text Channel
+- [Get5 Features](https://github.com/splewis/get5#get5)
+- Match Statistics Collection ***COMING SOON***
+- [Dathost](https://dathost.net/) Support ***COMING SOON***
