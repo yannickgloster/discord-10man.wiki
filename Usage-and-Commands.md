@@ -35,4 +35,4 @@ Once the game is over the team channels will be deleted but users will not be pu
 - `.map_pool <list of map names>`: Updates the map pool to the list of maps provided. **Untested.**
     - *Example:* `.map_pool de_dust2 de_mirage de_vertigo`: Sets the map pool to Dust2, Mirage, and Vertigo.
 - `.RCON_message <message>`: Sends the RCON command, `say <message>` to the CSGO Server to test if RCON works.
-- `.RCON_unban`: Unbans all users from the server.
+- `.RCON_unban`: Unbans all users from the server(s).
