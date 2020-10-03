@@ -165,3 +165,4 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
         - If you portfoward, you will need to edit `config.json`. Open it in a text editor
         - For `bot_IP` put in your public IP
             - [What is my IP](http://letmegooglethat.com/?q=what+is+my+ip)
+        - If you have issues port forwarding, you might want to remove python from the Windows firewall (if on Windows)
