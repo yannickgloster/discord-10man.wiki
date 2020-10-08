@@ -102,6 +102,7 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
     15) Now the bot is connected to the server, lets get the bot up and running!
 2) Install Python & Python Requirements
     1) Install the latest version of [Python](https://www.python.org/downloads/)
+        1) You may also need to download [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) if `brotlipy` fails to isntall.
     2) Check that python installed correctly by opening a terminal (Command Prompt on Windows), and running the command `python --version`
         - It should return `Python 3.8.3` (or a greater version number)
     3) Install [Pipenv](https://pipenv.pypa.io/en/latest/) by following these [instructions](https://pipenv.pypa.io/en/latest/install/#installing-pipenv):
