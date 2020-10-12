@@ -115,14 +115,15 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
     3) Rename `config_example.json` to `config.json`
     4) Open the file and edit the information:
         - Replace the `discord_token` with the token we got from your bot in Section 1) subsection v.
-        - Leave `bot_IP` blank for the time being
         - Fill in your server information
+        - For `bot_IP` put in your public IP
+            - [What is my IP](http://letmegooglethat.com/?q=what+is+my+ip)
         - If you have multiple servers, the json file might look something like this:
         
         ```json
         {
             "discord_token": "123fkdjsh123alksjfhlaskdjafhlkj1hl3kj4hlkjss",
-            "bot_IP": "",
+            "bot_IP": "123.123.123.123",
             "servers": [
                 {
                     "server_address": "csgo.yannickgloster.com",
@@ -164,6 +165,4 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
         - If you google the following, you will find a tutorial on how to do so:
         > How do I portforward [INSERT ROUTER NAME/SERVICE NAME]
         - If you portfoward, you will need to edit `config.json`. Open it in a text editor
-        - For `bot_IP` put in your public IP
-            - [What is my IP](http://letmegooglethat.com/?q=what+is+my+ip)
         - If you have issues port forwarding, you might want to remove python from the Windows firewall (if on Windows)
