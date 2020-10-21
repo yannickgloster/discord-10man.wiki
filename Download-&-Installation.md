@@ -102,7 +102,6 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
     15) Now the bot is connected to the server, lets get the bot up and running!
 2) Install Python & Python Requirements
     1) Install the latest version of [Python](https://www.python.org/downloads/)
-        1) You may also need to download [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) if `brotlipy` fails to install.
     2) Check that python installed correctly by opening a terminal (Command Prompt on Windows), and running the command `python --version`
         - It should return `Python 3.8.3` (or a greater version number)
     3) Install [Pipenv](https://pipenv.pypa.io/en/latest/) by following these [instructions](https://pipenv.pypa.io/en/latest/install/#installing-pipenv):
@@ -115,15 +114,17 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
     3) Rename `config_example.json` to `config.json`
     4) Open the file and edit the information:
         - Replace the `discord_token` with the token we got from your bot in Section 1) subsection v.
+        - Fill in `bot_IP` with the public IP of the bot, more info on that later on
+        - Get a Steam Web API Key from here
+            - [https://steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey)
         - Fill in your server information
-        - For `bot_IP` put in your public IP
-            - [What is my IP](http://letmegooglethat.com/?q=what+is+my+ip)
         - If you have multiple servers, the json file might look something like this:
         
         ```json
         {
             "discord_token": "123fkdjsh123alksjfhlaskdjafhlkj1hl3kj4hlkjss",
-            "bot_IP": "123.123.123.123",
+            "bot_IP": "",
+            "steam_web_API_key": "123ABDKLK12938712938SBDDS1723987",
             "servers": [
                 {
                     "server_address": "csgo.yannickgloster.com",
@@ -165,4 +166,5 @@ Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
         - If you google the following, you will find a tutorial on how to do so:
         > How do I portforward [INSERT ROUTER NAME/SERVICE NAME]
         - If you portfoward, you will need to edit `config.json`. Open it in a text editor
-        - If you have issues port forwarding, you might want to remove python from the Windows firewall (if on Windows)
+        - For `bot_IP` put in your public IP
+            - [What is my IP](http://letmegooglethat.com/?q=what+is+my+ip)
