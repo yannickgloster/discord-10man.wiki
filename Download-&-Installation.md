@@ -40,6 +40,8 @@ A full installation guide and documentation on the [Get5 Github](https://github.
 Go to the [releases section](https://github.com/yannickgloster/get5_eventapi/releases) of the Github and download the latest `get5_eventapi.smx`.
 Copy that file to `csgo/addons/sourcemod/plugins` on your CSGO Server.
 
+Don't forget to install [SteamWorks](https://forums.alliedmods.net/showthread.php?t=229556)
+
 ## Discord Bot Setup
 1) Connecting the Bot to your Server
     1) Head over to the [Discord Developer Portal](https://discord.com/developers/applications) and log in with your Discord account
